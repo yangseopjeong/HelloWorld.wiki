@@ -1,7 +1,7 @@
 # 정수형 타입의 byte
 byte(1), short(2), int(4), long(8) char(2){음수 값이 없음}
 # 실수형
-float(4){지수 8bit 가수 11bit} double(8){지수 11bit 가수 51bit}
+float(4){지수 8bit 가수 23bit} double(8){지수 11bit 가수 51bit}
 
 # 형변환 
 ## 자동 형변환 
