@@ -13,7 +13,7 @@ ex) https://github.com/yangseopjeong/HelloWorld/blob/main/javaex1.java
 # 연산자
 ## 산술연산자
 +,-,/,* 기본 사칙 연산자.
-수학이랑 똑같이 *,/우선 또한 ({[ 가로를 할경우 가로를 우선한다. /n
+수학이랑 똑같이 *,/우선 또한 ({[ 가로를 할경우 가로를 우선한다.
 %나머지 구하는 연산자
 
 
